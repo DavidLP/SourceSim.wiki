@@ -3,7 +3,7 @@ SourceSim is a program to simulate electrons and gammas from a radioactive sourc
 The current version does not support digitization of the interactions within the sensor yet!
 
 The program is described in the following. GEANT4 related informations are given in brackets. 
-To understand how a GEANT4 simulation works please use the sources given [here](http://geant4.cern.ch/support/userdocuments.shtml).
+To understand how a GEANT4 simulation works and howto install GEANT4 please use the sources given [here](http://geant4.cern.ch/support/userdocuments.shtml).
 
 ### Installation
 A GEANT4 installation is needed and it is recomment to use a Linux/Unix system since multithreating is not supported with Windows. If you do not know how to compile and start SourceSim you can check the [GEANT4 examples](http://geant4.cern.ch/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch10s02.html).
