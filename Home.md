@@ -53,8 +53,9 @@ The interactive commands are:
 
 ### Data
 During a simulation different histograms are filled with data. These histograms are:
-  0. Primary Energy Distribution
-  1. Primary x Distribution
+
+  0. Primary Energy Distribution (index 0)
+  1. Primary x Distribution (index 1)
   2. Primary y Distribution
   3. Secondary electrons energy distribution (e.g. ion decay)
   4. Secondary photons energy distribution
@@ -66,5 +67,6 @@ During a simulation different histograms are filled with data. These histograms 
   10. Sensor track Out angle
   11. Sensor energy deposit (triggered)
   12. Sensor dE/dx
+
 One can change the range and number of bins with commands like:
-_/analysis/h1/set 0 500 0 5 GeV_. This example changes the histogram 0 (Energy distribution) to have 500 bins from 0 to 5 GeV.
+_/analysis/h1/set 0 500 0 5 GeV_. This example changes the histogram with index 0 (energy distribution of primary particle) to have 500 bins from 0 to 5 GeV.
