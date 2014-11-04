@@ -5,9 +5,12 @@ The current version does not support digitization of the interactions within the
 The program is described in the following. GEANT4 related informations are given in brackets. 
 To understand how a GEANT4 simulation works please use the sources given [here](http://geant4.cern.ch/support/userdocuments.shtml).
 
-### Setup
+### Installation
+A GEANT4 installation is needed and it is recomment to use a Linux/Unix system since multithreating is not supported with Windows. If you do not know how to compile and start SourceSim you can check the [GEANT4 examples](http://geant4.cern.ch/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch10s02.html).
+
+### Experimental setup
 ![](https://cloud.githubusercontent.com/assets/6951141/4902367/dbe56aec-6438-11e4-9d83-d08b42a14e3c.jpg)
-The simulated setup (_G4VUserDetectorConstruction_) consist of the following objects:
+The experimental setup (_G4VUserDetectorConstruction_) consist of the following objects:
   * **Experimental world:**
     The experimental world defines where the experiment takes place. The standard parameter describe a room filled with air (_G4_AIR_) with a size of x/y/z = 10/10/20 cm. One can interactively change the experimental world (_DetectorMessenger::G4UImessenger_). The commands are: 
     * _/setup/world/material variable_: Set the world material. Vaccum is called _Galactic_.
@@ -47,3 +50,21 @@ The interactive commands are:
 
 * **Shield:**
   See source shield. The commands start with _/setup/shield/_. The standard material is lead.
+
+### Data
+During a simulation different histograms are filled with data. These histograms are:
+  0. Primary Energy Distribution
+  1. Primary x Distribution
+  2. Primary y Distribution
+  3. Secondary electrons energy distribution (e.g. ion decay)
+  4. Secondary photons energy distribution
+  5. Shield particle energy distribution (before)
+  6. Shield particle energy distribution (after)
+  7. Sensor energy deposit
+  8. Sensor track length
+  9. Sensor track In angle
+  10. Sensor track Out angle
+  11. Sensor energy deposit (triggered)
+  12. Sensor dE/dx
+One can change the range and number of bins with commands like:
+_/analysis/h1/set 0 500 0 5 GeV_. This example changes the histogram 0 (Energy distribution) to have 500 bins from 0 to 5 GeV.
